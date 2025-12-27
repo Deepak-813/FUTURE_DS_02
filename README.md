@@ -16,10 +16,10 @@ The dashboard provides clear insights into **ad spend, ROI, CTR, product sales, 
 ---
 
 ## 📈 Key Metrics
-- **Total Ad Spend:** 891.75K  
-- **Total ROI:** 141.83K  
-- **Total Products Sold:** 2M  
-- **Estimated Average CTR:** Calculated using campaign impressions and clicks
+- Total Ad Spend: 
+- Total ROI:  
+- Total Products Sold:
+- Estimated Average CTR:** Calculated using campaign impressions and clicks
 
 ---
 
